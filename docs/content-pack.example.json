@@ -1,0 +1,38 @@
+{
+  "id": "pack-example",
+  "createdAt": "2026-05-09T12:00:00.000Z",
+  "version": 1,
+  "productId": "prod-intercity",
+  "companyId": "company-flixbus-demo",
+  "inputSignature": "example",
+  "regenerationNote": "optional string when regenerating",
+  "core": {
+    "idea": "One sentence core idea.",
+    "primaryScript": "Short-form script paragraph(s)."
+  },
+  "instagram": {
+    "caption": "Caption with line breaks.\n\nSecond block.",
+    "carouselSlideTitles": ["Slide 1", "Slide 2"],
+    "hashtagThemes": ["TravelPlanning", "BusTravel"],
+    "cta": "Book in the app."
+  },
+  "tiktok": {
+    "hook": "First 1–2 seconds hook.",
+    "onScreenTextBeats": ["0s: …", "2s: …"],
+    "voiceoverScript": ["Line 1", "Line 2"],
+    "soundSuggestions": ["Royalty-safe beat description"]
+  },
+  "visualDirection": {
+    "shotList": ["Shot …"],
+    "scenePrompts": ["Prompt …"]
+  },
+  "calendar": [
+    {
+      "dayOffset": 0,
+      "title": "Post title",
+      "objective": "awareness",
+      "channel": "both"
+    }
+  ],
+  "assets": [{ "label": "Asset name", "description": "Brief for design" }]
+}
